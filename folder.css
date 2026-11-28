@@ -1,0 +1,40 @@
+
+body{
+    background-image:url(../STUDENTFOLDERS/gradient.jpg);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-align: center;
+    color:rgb(92, 54, 11)
+}
+
+header{
+    background-color:rgb(148, 83, 9);
+    padding: 10px;
+}
+
+a{
+    color: white;
+    margin: 10px;
+}
+
+.logo{
+    width: 50px;
+    position: absolute;
+    right: 10px;
+    top: 10px;
+}
+
+.container{
+    margin: 30px auto;
+}
+
+table{
+    margin: auto;
+    border-collapse: collapse;
+}
+
+th,td{
+    padding: 10px;
+    background-color: white;
+    border: 1px solid;
+    color:rgb(148, 83, 9)
+}
